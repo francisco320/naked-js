@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Native Wrappers UI - Zero Dependencies, Pure Performance</title>
+    <meta name="description"
+        content="Catálogo de wrappers JavaScript nativos. Sin dependencias, <1kb, código production-ready.">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts - Monospace -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Design System -->
+    <link rel="stylesheet" href="src/styles/main.css">
+</head>
+
+<body class="gradient-bg">
+
+    <!-- Hero Section -->
+    <header class="container mx-auto px-4 py-16 md:py-24 relative z-10">
+        <div class="max-w-4xl mx-auto text-center fade-in-up">
+            <h1
+                class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
+                Native Wrappers UI
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 mb-8 font-light">
+                Zero dependencies. <span class="text-cyan-400 font-semibold">&lt;1kb</span> snippets. Code smarter, not
+                harder.
+            </p>
+
+            <!-- Search Bar -->
+            <div class="max-w-2xl mx-auto relative">
+                <input type="search" id="searchInput"
+                    placeholder="🔍 Buscar wrappers (ej: localStorage, fetch, camera...)"
+                    class="w-full py-4 px-6 text-lg" />
+            </div>
+        </div>
+    </header>
+
+    <!-- Bento Grid - Categories (Filter Buttons) -->
+    <section class="container mx-auto px-4 pb-8">
+        <h2 class="text-2xl font-bold mb-6 text-center text-gray-300 tracking-tight">Categorías del Catálogo</h2>
+        <div class="bento-grid" id="categoryGrid">
+            <!-- Dynamically populated by main.js -->
+        </div>
+    </section>
+
+    <!-- Results Counter -->
+    <div class="container mx-auto px-4 pb-4">
+        <p id="resultsInfo" class="text-sm text-gray-500 mono"></p>
+    </div>
+
+    <!-- Main Content: Rendered Wrappers -->
+    <main class="container mx-auto px-4" id="wrappersContainer">
+        <!-- Dynamically rendered by renderCards() -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="container mx-auto px-4 py-12 text-center border-t border-gray-800 mt-16">
+        <p class="text-gray-500">
+            Built with ❤️ for developers who value performance and simplicity
+        </p>
+        <p class="text-gray-600 text-sm mt-2">
+            Zero dependencies • Production-ready • Open Source
+        </p>
+    </footer>
+
+    <!-- MVC Controller — ES Module entry point -->
+    <script type="module" src="src/main.js"></script>
+
+</body>
+
+</html>
